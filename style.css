@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 50px;
+}
+
+h1 {
+    font-size: 90px;
+}
+
+h2 {
+    color: gray;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
