@@ -1,31 +1,386 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mas Afa | My Engineering Journey</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Wafa — Engineering Journey</title>
+<meta name="description" content="The digital representation of Muhammad Wafa's engineering journey — AI-native engineer, builder, lifelong learner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Hi, I'm Mas Afa.</h1>
-    <h2>Building systems that help people live better.</h2>
+<!-- Background grid / noise layer -->
+<div class="bg-grid" aria-hidden="true"></div>
 
-    <p>wkwkwk.</p>
+<!-- Side navigation (commit-branch style) -->
+<nav class="side-nav" aria-label="Section navigation">
+  <ul>
+    <li><a href="#hero" class="side-nav__link" data-label="hero"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#about" class="side-nav__link" data-label="about"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#vision" class="side-nav__link" data-label="vision"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#goals" class="side-nav__link" data-label="goals"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#timeline" class="side-nav__link" data-label="timeline"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#running" class="side-nav__link" data-label="running"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#skills" class="side-nav__link" data-label="skills"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#learning" class="side-nav__link" data-label="learning"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#projects" class="side-nav__link" data-label="projects"><span class="side-nav__dot"></span></a></li>
+    <li><a href="#connect" class="side-nav__link" data-label="connect"><span class="side-nav__dot"></span></a></li>
+  </ul>
+</nav>
 
-    <p>gw masih latian</p>
+<!-- Top bar -->
+<header class="topbar">
+  <a href="#hero" class="topbar__brand">wafa<span class="cursor-blink">_</span></a>
+  <div class="topbar__meta">
+    <span class="tag tag--mono">v1.0.0</span>
+    <span class="topbar__status"><span class="status-dot"></span> building</span>
+  </div>
+</header>
 
-    <button id="journey-btn">My Journey</button>
-<button id="project-btn">My Projects</button>
-<button id="myGoals-btn">My Goals</button>
-<button id="contactMe-btn">My Contact Me</button>
+<main>
 
-    <script src="script.js"></script>
+  <!-- 1. HERO -->
+  <section id="hero" class="section hero">
+    <div class="hero__terminal" role="img" aria-label="Terminal introduction">
+      <div class="terminal__bar">
+        <span class="terminal__dot terminal__dot--red"></span>
+        <span class="terminal__dot terminal__dot--yellow"></span>
+        <span class="terminal__dot terminal__dot--green"></span>
+        <span class="terminal__title">wafa@journey:~</span>
+      </div>
+      <div class="terminal__body">
+        <p class="terminal__line"><span class="prompt">$</span> <span id="typedCommand"></span><span class="cursor-blink" id="typedCursor">_</span></p>
+        <div id="typedOutput" class="terminal__output"></div>
+      </div>
+    </div>
+
+    <h1 class="hero__name">Muhammad Wafa</h1>
+    <p class="hero__role">Technical Support Engineer <span class="dot-sep">·</span> AI Engineer in progress <span class="dot-sep">·</span> Runner</p>
+    <p class="hero__tagline">Documenting an engineering life, one commit at a time.</p>
+
+    <div class="hero__cta">
+      <a href="#about" class="btn btn--primary">Read the log</a>
+      <a href="#connect" class="btn btn--ghost">Get in touch</a>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section id="about" class="section">
+    <div class="section__head">
+      <span class="tag tag--mono">01 / about</span>
+      <h2 class="section__title">Who I am</h2>
+    </div>
+    <div class="about__grid">
+      <div class="about__text">
+        <p class="lead">I'm Muhammad Wafa — currently a <strong>Technical Support Engineer</strong>, in training to become an <strong>AI Engineer &amp; System Architect</strong>.</p>
+        <p>I spend my working hours solving problems for people who depend on systems staying up. I spend my learning hours studying how AI-native engineers build the next generation of those systems. This site sits at the intersection of both — a running log of where I am, and where I'm headed.</p>
+        <p>Outside of engineering, I run. Distance running taught me the same lesson software did: consistency beats intensity, and the log doesn't lie.</p>
+      </div>
+      <div class="about__facts">
+        <div class="fact">
+          <span class="fact__label">Role today</span>
+          <span class="fact__value">Technical Support Engineer</span>
+        </div>
+        <div class="fact">
+          <span class="fact__label">Building toward</span>
+          <span class="fact__value">AI Engineer &amp; System Architect</span>
+        </div>
+        <div class="fact">
+          <span class="fact__label">Also known for</span>
+          <span class="fact__value">Running, self-development, building in public</span>
+        </div>
+        <div class="fact">
+          <span class="fact__label">This site</span>
+          <span class="fact__value">A living project, not a static portfolio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. VISION / MISSION -->
+  <section id="vision" class="section section--dark">
+    <div class="section__head">
+      <span class="tag tag--mono">02 / vision</span>
+      <h2 class="section__title">What I believe in</h2>
+    </div>
+    <div class="vision__content">
+      <p class="vision__statement">
+        To build <span class="highlight">AI-powered systems</span> that help people live better lives —
+        while continuously documenting the personal and engineering journey it takes to get there.
+      </p>
+      <div class="vision__pillars">
+        <div class="pillar">
+          <span class="pillar__mark">01</span>
+          <h3>AI-native by practice</h3>
+          <p>Not just using AI tools — understanding how to design, automate, and architect real systems with them.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar__mark">02</span>
+          <h3>Documented, not polished</h3>
+          <p>This site shows the process, not just the highlight reel. Future me should be able to see the real path.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar__mark">03</span>
+          <h3>Whole-life engineering</h3>
+          <p>Physical, mental, financial, and spiritual growth are treated with the same rigor as technical growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CURRENT GOALS -->
+  <section id="goals" class="section">
+    <div class="section__head">
+      <span class="tag tag--mono">03 / goals</span>
+      <h2 class="section__title">Current goals</h2>
+    </div>
+    <div class="goals__list">
+      <div class="goal-item">
+        <div class="goal-item__check"></div>
+        <div class="goal-item__body">
+          <h3>Become an AI Engineer &amp; System Architect</h3>
+          <p>Move from support engineering into designing and building the systems themselves.</p>
+        </div>
+      </div>
+      <div class="goal-item">
+        <div class="goal-item__check"></div>
+        <div class="goal-item__body">
+          <h3>Build impactful AI systems</h3>
+          <p>Ship real, working AI products — not tutorials. Tools people actually use.</p>
+        </div>
+      </div>
+      <div class="goal-item">
+        <div class="goal-item__check"></div>
+        <div class="goal-item__body">
+          <h3>Master engineering workflows &amp; cloud technologies</h3>
+          <p>Deepen fluency in cloud infrastructure, DevOps practice, and production-grade engineering.</p>
+        </div>
+      </div>
+      <div class="goal-item">
+        <div class="goal-item__check"></div>
+        <div class="goal-item__body">
+          <h3>Grow as a whole person</h3>
+          <p>Physical, mental, financial, and spiritual improvement — tracked with the same discipline as code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ENGINEERING JOURNEY TIMELINE (signature element) -->
+  <section id="timeline" class="section">
+    <div class="section__head">
+      <span class="tag tag--mono">04 / timeline</span>
+      <h2 class="section__title">Engineering journey log</h2>
+      <p class="section__sub">A git log of the journey so far. Filter by branch to follow one thread at a time.</p>
+    </div>
+
+    <div class="timeline__filters" role="tablist" aria-label="Filter timeline by branch">
+      <button class="branch-filter is-active" data-branch="all">all</button>
+      <button class="branch-filter" data-branch="engineering">engineering</button>
+      <button class="branch-filter" data-branch="learning">learning</button>
+      <button class="branch-filter" data-branch="running">running</button>
+    </div>
+
+    <div class="timeline" id="timelineList">
+      <!-- populated by script.js -->
+    </div>
+  </section>
+
+  <!-- 6. RUNNING JOURNEY -->
+  <section id="running" class="section section--dark">
+    <div class="section__head">
+      <span class="tag tag--mono">05 / running</span>
+      <h2 class="section__title">Running journey</h2>
+    </div>
+    <div class="running__grid">
+      <div class="running__text">
+        <p class="lead">Running is where I practice the same principles I apply to engineering: show up daily, trust the log, let small consistent effort compound.</p>
+        <p>Every long run is a debugging session in patience. Every personal best is a shipped release.</p>
+      </div>
+      <div class="running__stats">
+        <div class="stat">
+          <span class="stat__value" data-target="0">0</span>
+          <span class="stat__label">Discipline, not motivation</span>
+        </div>
+        <div class="stat-note">
+          <p>Stats and race history will populate here as the log grows — this section is built to scale with real data over time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SKILLS & TECHNOLOGIES -->
+  <section id="skills" class="section">
+    <div class="section__head">
+      <span class="tag tag--mono">06 / skills</span>
+      <h2 class="section__title">Skills &amp; technologies</h2>
+    </div>
+    <div class="skills__grid">
+      <div class="skill-group">
+        <h3 class="skill-group__title">Support &amp; Systems</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Technical Troubleshooting</span>
+          <span class="skill-tag">Networking Fundamentals</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Customer-Facing Ops</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group__title">AI &amp; Automation</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Prompt Engineering</span>
+          <span class="skill-tag">AI Agents</span>
+          <span class="skill-tag">Automation Workflows</span>
+          <span class="skill-tag">LLM Tooling</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group__title">Engineering &amp; Cloud</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">AWS</span>
+          <span class="skill-tag">Git &amp; Version Control</span>
+          <span class="skill-tag">HTML / CSS / JS</span>
+          <span class="skill-tag">System Design (in progress)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CURRENT LEARNING ROADMAP -->
+  <section id="learning" class="section section--dark">
+    <div class="section__head">
+      <span class="tag tag--mono">07 / roadmap</span>
+      <h2 class="section__title">Current learning roadmap</h2>
+    </div>
+    <div class="roadmap">
+      <div class="roadmap__item is-current">
+        <span class="roadmap__status tag--flag">learning now</span>
+        <h3>AI Engineering Fundamentals</h3>
+        <p>LLM architecture, prompting, retrieval, and agentic workflows.</p>
+      </div>
+      <div class="roadmap__item">
+        <span class="roadmap__status">queued</span>
+        <h3>AI Automation &amp; Agent Systems</h3>
+        <p>Designing multi-step automations and agent-driven pipelines.</p>
+      </div>
+      <div class="roadmap__item">
+        <span class="roadmap__status">queued</span>
+        <h3>Cloud &amp; System Architecture</h3>
+        <p>AWS services, infrastructure design, and scalable system patterns.</p>
+      </div>
+      <div class="roadmap__item">
+        <span class="roadmap__status">queued</span>
+        <h3>Software Engineering Practice</h3>
+        <p>Clean architecture, testing, and production-grade workflows.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FUTURE AI PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section__head">
+      <span class="tag tag--mono">08 / projects</span>
+      <h2 class="section__title">Future AI projects</h2>
+      <p class="section__sub">The build queue. Click a card for the current status.</p>
+    </div>
+    <div class="project-grid">
+      <button class="project-card" data-status="Idea stage — designing the habit-loop model." data-name="AI Habit Tracker">
+        <span class="project-card__index">01</span>
+        <h3>AI Habit Tracker</h3>
+        <p>An AI system that tracks and nudges daily habits across life domains.</p>
+        <span class="project-card__tag">idea</span>
+      </button>
+      <button class="project-card" data-status="Idea stage — mapping the mentorship flow." data-name="AI Career Mentor">
+        <span class="project-card__index">02</span>
+        <h3>AI Career Mentor</h3>
+        <p>A guided AI mentor for engineering career decisions and growth planning.</p>
+        <span class="project-card__tag">idea</span>
+      </button>
+      <button class="project-card" data-status="Ongoing — small automations shipped regularly." data-name="AI Automation Projects">
+        <span class="project-card__index">03</span>
+        <h3>AI Automation Projects</h3>
+        <p>A collection of practical automations solving real day-to-day problems.</p>
+        <span class="project-card__tag">ongoing</span>
+      </button>
+      <button class="project-card" data-status="Concept stage — the long-term vision behind this site." data-name="AI Personal Operating System">
+        <span class="project-card__index">04</span>
+        <h3>AI Personal Operating System</h3>
+        <p>A unified system for managing goals, habits, learning, and life data with AI.</p>
+        <span class="project-card__tag">concept</span>
+      </button>
+      <button class="project-card" data-status="Planned — will document engineering lessons in public." data-name="Engineering Blog">
+        <span class="project-card__index">05</span>
+        <h3>Engineering Blog</h3>
+        <p>Long-form writing on lessons learned building and learning in public.</p>
+        <span class="project-card__tag">planned</span>
+      </button>
+      <button class="project-card" data-status="Concept stage — v5 of this site's roadmap." data-name="Life Dashboard">
+        <span class="project-card__index">06</span>
+        <h3>Life Dashboard</h3>
+        <p>A single view of physical, mental, financial, and spiritual progress.</p>
+        <span class="project-card__tag">concept</span>
+      </button>
+    </div>
+    <div class="project-status" id="projectStatus" aria-live="polite">
+      <span class="project-status__label">status</span>
+      <span class="project-status__text">Select a project card to see its current status.</span>
+    </div>
+  </section>
+
+  <!-- 10 & 11. CONNECT -->
+  <section id="connect" class="section section--dark section--connect">
+    <div class="section__head">
+      <span class="tag tag--mono">09 / connect</span>
+      <h2 class="section__title">Let's build something</h2>
+      <p class="section__sub">Open to conversations with recruiters, founders, fellow engineers, or anyone building with AI.</p>
+    </div>
+
+    <div class="connect__grid">
+      <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="connect-card">
+        <span class="connect-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M17.6 6.32A8.86 8.86 0 0012 4a8.94 8.94 0 00-7.75 13.4L3 21l3.7-1.22A8.94 8.94 0 0012 21a8.94 8.94 0 006.32-15.32 8.9 8.9 0 00-.72-.36z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 8.7c-.2.9.3 2.2 1.4 3.5s2.5 1.9 3.5 1.9c.6 0 1-.3 1.4-.9l.3-.5c.1-.2 0-.5-.2-.6l-1.5-.9c-.2-.1-.4-.1-.6.1l-.4.5c-.6-.2-1.2-.6-1.7-1.1s-.9-1.1-1.1-1.7l.5-.4c.2-.1.2-.4.1-.6L9.4 8c-.1-.2-.4-.3-.6-.2l-.3.9z" fill="currentColor"/></svg>
+        </span>
+        <span class="connect-card__label">WhatsApp</span>
+        <span class="connect-card__arrow">→</span>
+      </a>
+      <a href="https://linkedin.com/in/muhammad-wafa" target="_blank" rel="noopener" class="connect-card">
+        <span class="connect-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M7.5 10v6.5M7.5 7.2v.1M11.5 16.5V13c0-1.4.9-2.2 2-2.2s1.9.9 1.9 2.2v3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="connect-card__label">LinkedIn</span>
+        <span class="connect-card__arrow">→</span>
+      </a>
+      <a href="https://github.com/muhammadwafa" target="_blank" rel="noopener" class="connect-card">
+        <span class="connect-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.36 1.08 2.93.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .26.18.58.69.48A10 10 0 0012 2z" fill="currentColor"/></svg>
+        </span>
+        <span class="connect-card__label">GitHub</span>
+        <span class="connect-card__arrow">→</span>
+      </a>
+      <a href="mailto:hello@muhammadwafa.dev" class="connect-card">
+        <span class="connect-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="connect-card__label">Email</span>
+        <span class="connect-card__arrow">→</span>
+      </a>
+    </div>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Muhammad Wafa — this site is version-controlled with my life. Last commit: ongoing.</p>
+    </footer>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
 </body>
-
-<body>
-<h1>ABOUT ME</h1>
-<h1> lulusan Sistem Informasi dan sedang belajar menjadi engineer.</h1>
-</body>
-
 </html>
